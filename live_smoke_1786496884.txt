@@ -1,0 +1,1 @@
+bare clone+push smoke test test/live-run-smoke-1786496882
